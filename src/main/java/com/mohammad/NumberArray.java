@@ -9,7 +9,8 @@ public class NumberArray {
   public static void main(String[] args) {
       int [] arr = {100, 200, 300, 300, 400};
     System.out.println(duplicateExist(arr));
-   method_six();
+   NumberArray numberArray = new NumberArray();
+   numberArray.method_seven();
   }
 
   /*
@@ -75,5 +76,13 @@ public class NumberArray {
     public static int method_six() {
         int [] numbers = {45, 65, 100, 3, 3000, 2, 5000};
         return (int) stream(numbers).boxed().sorted().distinct().findFirst().get();
+    }
+    /*
+    find the 3rd lowest number from the array
+     */
+    public  void method_seven() {
+        int [] numbers = {100, 200, 400, 300, 600, 5000, 10000};
+     int third_lowest_number = stream(numbers).boxed().sorted().distinct().skip(2).findFirst().get();
+    System.out.println(third_lowest_number);
     }
 }
