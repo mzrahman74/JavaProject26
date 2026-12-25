@@ -10,7 +10,7 @@ public class NumberArray {
       int [] arr = {100, 200, 300, 300, 400};
     System.out.println(duplicateExist(arr));
    NumberArray numberArray = new NumberArray();
-   numberArray.method_seven();
+   numberArray.method_eight();
   }
 
   /*
@@ -84,5 +84,13 @@ public class NumberArray {
         int [] numbers = {100, 200, 400, 300, 600, 5000, 10000};
      int third_lowest_number = stream(numbers).boxed().sorted().distinct().skip(2).findFirst().get();
     System.out.println(third_lowest_number);
+    }
+    /*
+    find the 2nd lowest number from the array
+     */
+    public void method_eight() {
+        int [] numbers = {500, 600, 5000, 6000, 100000, 20000};
+        int second_lowest_number = stream(numbers).boxed().sorted().distinct().skip(1).findFirst().get();
+    System.out.println(second_lowest_number);
     }
 }
